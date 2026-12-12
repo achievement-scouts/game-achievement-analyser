@@ -60,9 +60,10 @@ Given the list of files available in your install directory, use common patterns
 - HTML5
 - Electron
 - NW.js
+- Clickteam Fusion
+- Construct 3
 
 Several other engines have some support but have not been tested across a wide range of games:
-
 - HuneX
 - Twine
 - Tauri
@@ -74,6 +75,7 @@ Several other engines have some support but have not been tested across a wide r
 - Flash
 - Artemis
 - Wolf RPG Editor
+- Adobe AIR
 
 Unity specifically has several different Visual Novel frameworks, with varying degrees of popularity and coverage:
 - Naninovel
