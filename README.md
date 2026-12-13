@@ -1,7 +1,7 @@
 # Usage instructions
 
 ## Download
-- Download [our achievement analyser skill](/game-achievement-analyzer.skill)
+- Download [our achievement analyser skill](/game-achievement-analyser.skill)
 - Download and install [Claude for Desktop](https://claude.com/product/overview)
 - Launch Claude
 
