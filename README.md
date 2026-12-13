@@ -120,14 +120,14 @@ Claude comes with four plans for personal use: Free, Pro, Max, and Ultra. Their 
 In each section below we'll look at the differences between the plans in relation to this skill's capabilities and usage. Benefits or differences not relevant to us are not covered.
 
 ### Model Quality
+**TL;DR:** Sonnet is okay for a lot of games, but Free users may have difficulty generating fully accurate guides for sufficiently complex games. If you have a paid plan, Opus is preferable.
+
 Claude currently offers four model varieties: Haiku, Sonnet, Opus, and Fable. These are listed in ascending order of capabilities.
 
 - **Haiku**: Available in all plans. Intended only for very short tasks, like language classification. This model is not suitable for running this skill.
 - **Sonnet**: Available in all plans. General-purpose model, but struggles on very complex tasks. Can easily guide a basic VN, identify exactly what an achievement's requirements are, or find any dev modes/cheat codes, but may struggle with accurately guiding very long and intricate games with a lot of stats that need to meet triggers at the same time.
 - **Opus**: Available only in paid plans (Pro/Max/Ultra). Opus can fairly reliably complete any gaming-related task you throw at it. It can easily crack encrypted files, write accurate full guides for the most complex dating sims, create solvers for novel puzzle games, make step-by-step pathing for point-and-clicks, and much more. This is the preferred model if you have access to it.
 - **Fable**: Available only in high-tier plans (Max/Ultra), and can only be used for 50% of your weekly usage limits. Fable is designed for very long-form tasks, e.g., software development projects that stretch over months. As most game analyses are single-shot prompts that have runtime measured in minutes, this model is substantially stronger than is necessary for our purposes.
-
-**TL;DR:** Sonnet is okay for a lot of games, but Free users may have difficulty generating fully accurate guides for sufficiently complex games. If you have a paid plan, Opus is preferable.
 
 ### Quality of Life features
 Claude's paid plans offer some functionality that the skill uses by default. We have fallbacks for Free plan users, and none of these functionalities are critical, but it will affect the user workflow.
@@ -164,9 +164,9 @@ This may require installation of engine-specific command line tools onto your de
 
 Since 2 November 2026, Claude models have had tighter restrictions on "game cloning". Due to these restrictions, it is sometimes hesitant to crack encryption on files containing game assets. Notably, these limitations are not intended to block the task that we are performing, and as such Claude will only refuse to perform the task if it is framed in a way such that it seems like it might be someone trying to reframe asset ripping as a legitimate activity. The skill has wording to explicitly state its purpose and actions in a way that assuages concern about cracking encrypted files, but if you need to provide follow-up prompts your wording will also matter.
 
-Whenever asking Claude to decrypt a file through non-traditional methods (bytecode analysis, bruteforce, etcetera) always reiterate that this is for the sole purpose of verifying the achievement triggers, that extraction of audio/visual assets is not necessary or desired, and that only the analysis results need to be put in chat, not any of the extracted files.
+Whenever asking Claude to decrypt a file through non-traditional methods (bytecode analysis, bruteforce, etc.) always reiterate that this is for the sole purpose of verifying the achievement triggers, that extraction of audio/visual assets is not necessary or desired, and that only the analysis results need to be put in chat, not any of the extracted files.
 
-We have not had any analysis session fail on system-wide guardrail contraints with these instructions.
+We have not had any analysis session fail on system-wide guardrail constraints with these instructions.
 
 ## Weird quirks and edge cases
 
