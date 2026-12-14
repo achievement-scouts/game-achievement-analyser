@@ -9,7 +9,7 @@
 ### Filesystem installation
 - Click "Plugins" in the top-left
 - Type "Filesystem" into the search box
-- Install Filesystem connector
+- Install Filesystem connector/desktop extension
 - Enable it, and add your Steam library directory to allowed list 
   - *(The full path is usually `C:\Program Files (x86)\Steam\steamapps\common\`)*
 - File > Exit and restart Claude
