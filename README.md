@@ -34,7 +34,7 @@ Claude's settings are accessed by clicking on your username in the bottom left >
 - **Always run this skill in Manual mode.** This can be changed at the bottom-right of any chat session. Auto mode is less capable than Manual mode and will be blocked by Oversight from doing many tasks we require. Manual mode will instead request your permission on such tasks instead of outright blocking it.
 - Create a new chat session
   - **For Claude Pro**
-    - Say "Use achievement analysis skill on this game: C:/path/to/game"
+    - Say "/game-achievement-analyser C:/path/to/game"
   - **For Claude Free**
     - Attach game's important files (scripts.rpa/rpyc/rpy, Assembly-CSharp.dll, etc) to chat and say "Use your achievement analysis skill on this game. Other files exist at C:/path/to/game - ask for me to upload any that would be useful"
 - Select "Allow" when it prompts for folder access
