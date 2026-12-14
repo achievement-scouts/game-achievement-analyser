@@ -7,7 +7,7 @@
 
 ## Setup
 ### Filesystem installation
-- Click "Plugins" in the top-right
+- Click "Plugins" in the top-left
 - Type "Filesystem" into the search box
 - Install Filesystem connector
 - Enable it, and add your Steam library directory to allowed list 
@@ -15,18 +15,20 @@
 - File > Exit and restart Claude
 
 ### Settings configuration
+Claude's settings are accessed by clicking on your username in the bottom left > Settings
 - Capabilities > Create and edit files | ON
 - Capabilities > Use the internet while making files | ON
 - Capabilities > Allowed websites | STANDARD DOWNLOAD SITES ONLY
 - (Optional) Your Claude > Generate memory from chats | ON
-  - *The skill can personalise guides based on your own Steam achievement unlocks. It stores whether or not you wish for it to do this in local memory. We recommend having it turned off (and just using the pre-packaged generic Steam check) in most cases.*
+  - *The skill can personalise guides based on your own Steam achievement unlocks. It stores whether or not you wish for it to do this in local memory. We recommend having personalisation turned off (and just using the pre-packaged generic Steam check) in most cases.*
  
 ### Skill installation (this will need to be done for each new skill update)
 - Download our custom skill from the link above
 - Click "Plugins"
 - Click "Add" > "Upload Plugin"
+  - *(If you already have an old copy of the skill installed, instead go Skills > game-achievement-analyser > ... > Upload new version)*
 - Drag the `.skill` file into the upload box, and then click "Upload"
-  - *(Optional) If your Claude has proposed updates to the skill in previous sessions, you may wish to give it the new .skill in a new chat session and say "Merge this with your existing achievement analyser skill", to avoid losing any changes you've made. Otherwise, you can safely Replace the existing skill*
+  - *(Optional) If your Claude has proposed updates to the skill in previous sessions, you may wish to give it the new .skill in a new chat session and say "Merge this with your existing achievement analyser skill", to avoid losing any changes you've made. Otherwise, you can safely replace the existing skill*
 	
 ## Generic workflow
 - **Always run this skill in Manual mode.** This can be changed at the bottom-right of any chat session. Auto mode is less capable than Manual mode and will be blocked by Oversight from doing many tasks we require. Manual mode will instead request your permission on such tasks instead of outright blocking it.
@@ -76,6 +78,9 @@ Several other engines have some support but have not been tested across a wide r
 - Artemis
 - Wolf RPG Editor
 - Adobe AIR
+- Rust (native)
+- Flutter
+- SRPG Studio
 
 Unity specifically has several different Visual Novel frameworks, with varying degrees of popularity and coverage:
 - Naninovel
