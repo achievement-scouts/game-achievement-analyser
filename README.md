@@ -81,6 +81,7 @@ Several other engines have some support but have not been tested across a wide r
 - Rust (native)
 - Flutter
 - SRPG Studio
+- GDevelop
 
 Unity specifically has several different Visual Novel frameworks, with varying degrees of popularity and coverage:
 - Naninovel
