@@ -82,11 +82,14 @@ Several other engines have some support but have not been tested across a wide r
 - Flutter
 - SRPG Studio
 - GDevelop
+- Kirikiri
+- Flash
 
 Unity specifically has several different Visual Novel frameworks, with varying degrees of popularity and coverage:
 - Naninovel
 - Utage
 - MinusNGIN
+- Ink
 
 ## Achievement trigger detection
 The skill will look through all of the calls to various Steam API functions to identify any parts of the game code that interact with achievements. It will then analyse the call chain of these functions, and identify any triggers, checks, or requirements that must be met in order for the achievement to be earned.
